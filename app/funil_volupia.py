@@ -43,11 +43,10 @@ def previa(lead: dict) -> dict:
     porta = p["porta"]
     t1, t2 = plano21.TITULO[porta]
     diag = plano21.diagnostico(p)
-    sem = plano21.SEMANAS[porta]
     return {"titulo": f"{p['primeiro']}, o seu plano de 21 dias está pronto",
             "subtitulo": f"{t1} {t2} · " + ("versão a dois" if p["dupla"] else "versão individual"),
-            "destaques": [{"rotulo": "dias", "valor": "21"}, {"rotulo": "minutos por dia", "valor": "10 a 20"},
-                          {"rotulo": "semana 1", "valor": sem[0]}, {"rotulo": "semana 3", "valor": sem[2]}],
+            "destaques": [{"rotulo": "dias", "valor": "21"}, {"rotulo": "minutos por dia", "valor": "15"},
+                          {"rotulo": "semanas", "valor": "3"}, {"rotulo": "exercícios", "valor": str(len(plano21.EXER_PORTA[porta]))}],
             "texto": (diag[0] if len(diag) > 1 else "") + "\n" + PRIMEIRO_DIA[porta],
             "bloqueado": [{"titulo": t} for t in BLOQ[porta]]}
 
