@@ -1,0 +1,89 @@
+{
+ "durar": {
+  "principal": {
+   "nome": "Plano Mais controle 21 dias",
+   "preco": 14.9,
+   "oferta_cakto": "rempkge",
+   "descricao": "Plano pessoal em PDF, montado com as suas respostas, na hora e com nome neutro."
+  },
+  "guia": {
+   "nome": "Guia do casal: 30 encontros",
+   "preco": 9.9,
+   "oferta_cakto": "pmafonb",
+   "descricao": "30 ideias para conversar, tocar e sair da rotina a dois, em PDF."
+  }
+ },
+ "erecao": {
+  "principal": {
+   "nome": "Plano Ereção e confiança 21 dias",
+   "preco": 14.9,
+   "oferta_cakto": "rempkge",
+   "descricao": "Plano pessoal em PDF, montado com as suas respostas, na hora e com nome neutro."
+  },
+  "guia": {
+   "nome": "Guia do casal: 30 encontros",
+   "preco": 9.9,
+   "oferta_cakto": "pmafonb",
+   "descricao": "30 ideias para conversar, tocar e sair da rotina a dois, em PDF."
+  }
+ },
+ "libido": {
+  "principal": {
+   "nome": "Plano Desejo de volta 21 dias",
+   "preco": 14.9,
+   "oferta_cakto": "rempkge",
+   "descricao": "Plano pessoal em PDF, montado com as suas respostas, na hora e com nome neutro."
+  },
+  "guia": {
+   "nome": "Guia do casal: 30 encontros",
+   "preco": 9.9,
+   "oferta_cakto": "pmafonb",
+   "descricao": "30 ideias para conversar, tocar e sair da rotina a dois, em PDF."
+  }
+ },
+ "casal": {
+  "principal": {
+   "nome": "Plano Reacender a dois 21 dias",
+   "preco": 14.9,
+   "oferta_cakto": "rempkge",
+   "descricao": "Plano pessoal em PDF, montado com as suas respostas, na hora e com nome neutro."
+  },
+  "guia": {
+   "nome": "Guia do casal: 30 encontros",
+   "preco": 9.9,
+   "oferta_cakto": "pmafonb",
+   "descricao": "30 ideias para conversar, tocar e sair da rotina a dois, em PDF."
+  }
+ },
+ "pornografia": {
+  "principal": {
+   "nome": "Plano Menos tela 21 dias",
+   "preco": 14.9,
+   "oferta_cakto": "rempkge",
+   "descricao": "Plano pessoal em PDF, montado com as suas respostas, na hora e com nome neutro."
+  },
+  "guia": {
+   "nome": "Guia do casal: 30 encontros",
+   "preco": 9.9,
+   "oferta_cakto": "pmafonb",
+   "descricao": "30 ideias para conversar, tocar e sair da rotina a dois, em PDF."
+  }
+ },
+ "_combos": {
+  "durar": {
+   "guia": "pmafonb"
+  },
+  "erecao": {
+   "guia": "pmafonb"
+  },
+  "libido": {
+   "guia": "pmafonb"
+  },
+  "casal": {
+   "guia": "pmafonb"
+  },
+  "pornografia": {
+   "guia": "pmafonb"
+  }
+ }
+}

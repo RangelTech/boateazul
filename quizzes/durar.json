@@ -1,0 +1,224 @@
+{
+ "titulo": "Mais controle em 21 dias",
+ "titulo_pagina": "Plano de 21 dias para ter mais controle | VolupIA",
+ "descricao": "Exercícios de respiração, assoalho pélvico e controle, 15 minutos por dia, no seu ritmo.",
+ "rodape": "VolupIA · Conteúdo para maiores de 18 anos.",
+ "capa": {
+  "titulo": "Terminar antes do que queria tem treino. E começa pela respiração.",
+  "texto": "Responda 9 perguntas e receba na hora um plano de 21 dias com os exercícios que urologistas e terapeutas sexuais usam.",
+  "selos": [
+   "Prévia grátis",
+   "100% sigiloso",
+   "PDF na hora"
+  ],
+  "botao": "Montar o meu plano",
+  "nota": "Para homens maiores de 18 anos"
+ },
+ "passos": [
+  {
+   "id": "maior",
+   "tipo": "escolha",
+   "pergunta": "Antes de começar: este plano é só para maiores de 18 anos. Suas respostas são confidenciais e servem só para montar o seu plano.",
+   "opcoes": [
+    {
+     "t": "Tenho 18 anos ou mais e quero continuar",
+     "v": "sim"
+    }
+   ]
+  },
+  {
+   "id": "relacao",
+   "tipo": "escolha",
+   "pergunta": "Hoje você está…",
+   "opcoes": [
+    {
+     "t": "Casado(a) ou morando junto",
+     "v": "casado"
+    },
+    {
+     "t": "Namorando",
+     "v": "namoro"
+    },
+    {
+     "t": "Ficando com alguém",
+     "v": "ficando"
+    },
+    {
+     "t": "Solteiro(a)",
+     "v": "solteiro"
+    }
+   ]
+  },
+  {
+   "id": "tempo",
+   "tipo": "escolha",
+   "pergunta": "Depois que começa, quanto tempo costuma durar?",
+   "opcoes": [
+    {
+     "t": "Menos de 1 minuto",
+     "v": "menos1"
+    },
+    {
+     "t": "De 1 a 2 minutos",
+     "v": "1a2"
+    },
+    {
+     "t": "De 2 a 5 minutos",
+     "v": "2a5"
+    },
+    {
+     "t": "Mais de 5, mas quero mais controle",
+     "v": "mais5"
+    }
+   ]
+  },
+  {
+   "id": "desde",
+   "tipo": "escolha",
+   "pergunta": "Desde quando é assim?",
+   "opcoes": [
+    {
+     "t": "Sempre foi assim",
+     "v": "sempre"
+    },
+    {
+     "t": "Começou há pouco tempo",
+     "v": "recente"
+    },
+    {
+     "t": "Depende da situação",
+     "v": "situacao"
+    }
+   ]
+  },
+  {
+   "id": "i1",
+   "tipo": "info",
+   "numero": "1 em cada 5",
+   "titulo": "Você não está sozinho",
+   "texto": "Cerca de 1 em cada 5 homens relata terminar antes do que gostaria. É a queixa sexual masculina mais comum, e o controle melhora com treino.",
+   "fonte": "Porst et al., European Urology, 2007"
+  },
+  {
+   "id": "ansiedade",
+   "tipo": "escolha",
+   "pergunta": "Você fica ansioso antes ou durante?",
+   "opcoes": [
+    {
+     "t": "Muito",
+     "v": "muito"
+    },
+    {
+     "t": "Às vezes",
+     "v": "as_vezes"
+    },
+    {
+     "t": "Quase nunca",
+     "v": "nao"
+    }
+   ]
+  },
+  {
+   "id": "porno",
+   "tipo": "escolha",
+   "pergunta": "Com que frequência você vê pornografia?",
+   "opcoes": [
+    {
+     "t": "Todo dia",
+     "v": "diario"
+    },
+    {
+     "t": "Algumas vezes por semana",
+     "v": "semana"
+    },
+    {
+     "t": "Raramente ou nunca",
+     "v": "raro"
+    }
+   ]
+  },
+  {
+   "id": "idade",
+   "tipo": "numero",
+   "pergunta": "Quantos anos você tem?",
+   "placeholder": "Ex.: 34"
+  },
+  {
+   "id": "exercicio",
+   "tipo": "escolha",
+   "pergunta": "Quantas vezes por semana você se exercita?",
+   "opcoes": [
+    {
+     "t": "Quase nunca",
+     "v": "nunca"
+    },
+    {
+     "t": "1 ou 2 vezes",
+     "v": "pouco"
+    },
+    {
+     "t": "3 vezes ou mais",
+     "v": "regular"
+    }
+   ]
+  },
+  {
+   "id": "nome",
+   "tipo": "texto",
+   "pergunta": "Como você quer ser chamado(a) no plano?",
+   "placeholder": "Ex.: Rafael",
+   "min": 2
+  },
+  {
+   "id": "carregando",
+   "tipo": "carregando",
+   "titulo": "Montando o seu plano",
+   "itens": [
+    "Ajustando os exercícios ao seu tempo",
+    "Separando as 3 semanas",
+    "Preparando o seu registro"
+   ],
+   "segundos": 6
+  },
+  {
+   "id": "contato",
+   "tipo": "dados",
+   "campos": [
+    "email",
+    "whatsapp"
+   ],
+   "pergunta": "{nome}, o seu plano está pronto",
+   "ajuda": "Para onde mando? O e-mail chega com assunto discreto e o arquivo tem nome neutro. Seus dados ficam só com a gente e você pode pedir para apagar a qualquer hora.",
+   "botao": "Ver meu resultado"
+  }
+ ],
+ "resultado": {
+  "selo": "Seu plano",
+  "inclui": [
+   "Os 7 exercícios explicados passo a passo",
+   "21 dias, um por vez, de 10 a 20 minutos",
+   "Escala de excitação e para-e-volta",
+   "Semana 3 a dois (ou sozinho, se for o caso)",
+   "Posições que dão controle",
+   "Dicas naturais de apoio"
+  ],
+  "botao": "Quero o meu plano",
+  "garantia": "7 dias. Não gostou, devolvemos o valor.",
+  "garantia_curta": "Garantia de 7 dias",
+  "contador": false,
+  "faq": [
+   {
+    "p": "Preciso de parceira para fazer?",
+    "r": "Não. As duas primeiras semanas são sozinho; a terceira tem versão a dois e versão solo."
+   },
+   {
+    "p": "Alguém vai saber?",
+    "r": "Não. O e-mail chega com assunto discreto, o arquivo tem nome neutro e a cobrança aparece como Cakto."
+   },
+   {
+    "p": "Em quanto tempo melhora?",
+    "r": "Cada pessoa tem o seu ritmo. Muita gente sente diferença durante as 3 semanas, mas não prometemos resultado nem prazo."
+   }
+  ]
+ }
+}

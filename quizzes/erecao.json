@@ -1,0 +1,265 @@
+{
+ "titulo": "Ereção e confiança em 21 dias",
+ "titulo_pagina": "Plano de 21 dias para ereção e confiança | VolupIA",
+ "descricao": "Corpo, cabeça e casal: exercícios e hábitos com evidência, sem remédio.",
+ "rodape": "VolupIA · Conteúdo para maiores de 18 anos.",
+ "capa": {
+  "titulo": "Falhou uma vez e agora a cabeça não deixa? Dá para quebrar esse ciclo.",
+  "texto": "Responda 11 perguntas e receba na hora um plano de 21 dias: aeróbico, assoalho pélvico e o método que tira a ansiedade do caminho.",
+  "selos": [
+   "Prévia grátis",
+   "100% sigiloso",
+   "PDF na hora"
+  ],
+  "botao": "Montar o meu plano",
+  "nota": "Para homens maiores de 18 anos"
+ },
+ "passos": [
+  {
+   "id": "maior",
+   "tipo": "escolha",
+   "pergunta": "Antes de começar: este plano é só para maiores de 18 anos. Suas respostas são confidenciais e servem só para montar o seu plano.",
+   "opcoes": [
+    {
+     "t": "Tenho 18 anos ou mais e quero continuar",
+     "v": "sim"
+    }
+   ]
+  },
+  {
+   "id": "relacao",
+   "tipo": "escolha",
+   "pergunta": "Hoje você está…",
+   "opcoes": [
+    {
+     "t": "Casado(a) ou morando junto",
+     "v": "casado"
+    },
+    {
+     "t": "Namorando",
+     "v": "namoro"
+    },
+    {
+     "t": "Ficando com alguém",
+     "v": "ficando"
+    },
+    {
+     "t": "Solteiro(a)",
+     "v": "solteiro"
+    }
+   ]
+  },
+  {
+   "id": "oque",
+   "tipo": "escolha",
+   "pergunta": "O que mais acontece?",
+   "opcoes": [
+    {
+     "t": "Dificuldade para ter ereção",
+     "v": "ter"
+    },
+    {
+     "t": "Perco no meio",
+     "v": "perde"
+    },
+    {
+     "t": "Sozinho funciona, com outra pessoa não",
+     "v": "parceria"
+    },
+    {
+     "t": "Perco na hora da camisinha",
+     "v": "camisinha"
+    }
+   ]
+  },
+  {
+   "id": "matinal",
+   "tipo": "escolha",
+   "pergunta": "Você acorda com ereção algumas manhãs?",
+   "opcoes": [
+    {
+     "t": "Sim, quase sempre",
+     "v": "sim"
+    },
+    {
+     "t": "Às vezes",
+     "v": "as_vezes"
+    },
+    {
+     "t": "Raramente ou nunca",
+     "v": "nao"
+    }
+   ]
+  },
+  {
+   "id": "desde",
+   "tipo": "escolha",
+   "pergunta": "Desde quando?",
+   "opcoes": [
+    {
+     "t": "Há menos de 6 meses",
+     "v": "recente"
+    },
+    {
+     "t": "Há mais de 6 meses",
+     "v": "antigo"
+    },
+    {
+     "t": "Sempre foi assim",
+     "v": "sempre"
+    }
+   ]
+  },
+  {
+   "id": "i1",
+   "tipo": "info",
+   "numero": "Corpo + cabeça",
+   "titulo": "Ereção é sangue e cabeça no lugar",
+   "texto": "O plano treina os dois: aeróbico e assoalho pélvico para o sangue chegar, foco nas sensações para a cabeça parar de travar."
+  },
+  {
+   "id": "saude",
+   "tipo": "multi",
+   "pergunta": "Você tem alguma destas condições?",
+   "opcoes": [
+    {
+     "t": "Pressão alta",
+     "v": "pressao"
+    },
+    {
+     "t": "Diabetes",
+     "v": "diabetes"
+    },
+    {
+     "t": "Colesterol alto",
+     "v": "colesterol"
+    },
+    {
+     "t": "Sobrepeso",
+     "v": "peso"
+    },
+    {
+     "t": "Ansiedade ou depressão",
+     "v": "humor"
+    },
+    {
+     "t": "Nenhuma",
+     "v": "nenhuma"
+    }
+   ]
+  },
+  {
+   "id": "fumo",
+   "tipo": "escolha",
+   "pergunta": "Você fuma?",
+   "opcoes": [
+    {
+     "t": "Sim",
+     "v": "sim"
+    },
+    {
+     "t": "Não",
+     "v": "nao"
+    }
+   ]
+  },
+  {
+   "id": "alcool",
+   "tipo": "escolha",
+   "pergunta": "E bebida alcoólica?",
+   "opcoes": [
+    {
+     "t": "Quase nunca",
+     "v": "pouco"
+    },
+    {
+     "t": "No fim de semana",
+     "v": "fds"
+    },
+    {
+     "t": "Quase todo dia",
+     "v": "diario"
+    }
+   ]
+  },
+  {
+   "id": "idade",
+   "tipo": "numero",
+   "pergunta": "Quantos anos você tem?",
+   "placeholder": "Ex.: 34"
+  },
+  {
+   "id": "exercicio",
+   "tipo": "escolha",
+   "pergunta": "Quantas vezes por semana você se exercita?",
+   "opcoes": [
+    {
+     "t": "Quase nunca",
+     "v": "nunca"
+    },
+    {
+     "t": "1 ou 2 vezes",
+     "v": "pouco"
+    },
+    {
+     "t": "3 vezes ou mais",
+     "v": "regular"
+    }
+   ]
+  },
+  {
+   "id": "nome",
+   "tipo": "texto",
+   "pergunta": "Como você quer ser chamado(a) no plano?",
+   "placeholder": "Ex.: Rafael",
+   "min": 2
+  },
+  {
+   "id": "carregando",
+   "tipo": "carregando",
+   "titulo": "Montando o seu plano",
+   "itens": [
+    "Cruzando saúde e hábitos",
+    "Separando as 3 semanas",
+    "Preparando o seu registro"
+   ],
+   "segundos": 6
+  },
+  {
+   "id": "contato",
+   "tipo": "dados",
+   "campos": [
+    "email",
+    "whatsapp"
+   ],
+   "pergunta": "{nome}, o seu plano está pronto",
+   "ajuda": "Para onde mando? O e-mail chega com assunto discreto e o arquivo tem nome neutro. Seus dados ficam só com a gente e você pode pedir para apagar a qualquer hora.",
+   "botao": "Ver meu resultado"
+  }
+ ],
+ "resultado": {
+  "selo": "Seu plano",
+  "inclui": [
+   "O que as suas respostas indicam",
+   "21 dias de aeróbico, Kegel e foco nas sensações",
+   "Roteiro para tirar a ansiedade de desempenho",
+   "Como usar a camisinha sem perder a ereção",
+   "Rotina para manter depois do dia 21",
+   "Dicas naturais: beterraba, ginseng, citrulina"
+  ],
+  "botao": "Quero o meu plano",
+  "garantia": "7 dias. Não gostou, devolvemos o valor.",
+  "garantia_curta": "Garantia de 7 dias",
+  "contador": false,
+  "faq": [
+   {
+    "p": "Alguém vai saber?",
+    "r": "Não. O e-mail chega com assunto discreto, o arquivo tem nome neutro e a cobrança aparece como Cakto."
+   },
+   {
+    "p": "Em quanto tempo melhora?",
+    "r": "Cada pessoa tem o seu ritmo. Muita gente sente diferença durante as 3 semanas, mas não prometemos resultado nem prazo."
+   }
+  ]
+ }
+}

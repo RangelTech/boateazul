@@ -1,0 +1,209 @@
+{
+ "titulo": "Desejo de volta em 21 dias",
+ "titulo_pagina": "Plano de 21 dias para o desejo voltar | VolupIA",
+ "descricao": "Entenda o que freia o seu desejo e o que acende, com exercícios de 15 minutos.",
+ "rodape": "VolupIA · Conteúdo para maiores de 18 anos.",
+ "capa": {
+  "titulo": "Sem vontade há meses? O desejo tem freios. Dá para tirar um por um.",
+  "texto": "Responda 10 perguntas e receba um plano de 21 dias, para você ou para o casal.",
+  "selos": [
+   "Prévia grátis",
+   "100% sigiloso",
+   "PDF na hora"
+  ],
+  "botao": "Montar o meu plano",
+  "nota": "Para homens e mulheres maiores de 18 anos"
+ },
+ "passos": [
+  {
+   "id": "maior",
+   "tipo": "escolha",
+   "pergunta": "Antes de começar: este plano é só para maiores de 18 anos. Suas respostas são confidenciais e servem só para montar o seu plano.",
+   "opcoes": [
+    {
+     "t": "Tenho 18 anos ou mais e quero continuar",
+     "v": "sim"
+    }
+   ]
+  },
+  {
+   "id": "sexo",
+   "tipo": "escolha",
+   "pergunta": "Você é…",
+   "opcoes": [
+    {
+     "t": "Homem",
+     "v": "m"
+    },
+    {
+     "t": "Mulher",
+     "v": "f"
+    }
+   ]
+  },
+  {
+   "id": "relacao",
+   "tipo": "escolha",
+   "pergunta": "Hoje você está…",
+   "opcoes": [
+    {
+     "t": "Casado(a) ou morando junto",
+     "v": "casado"
+    },
+    {
+     "t": "Namorando",
+     "v": "namoro"
+    },
+    {
+     "t": "Ficando com alguém",
+     "v": "ficando"
+    },
+    {
+     "t": "Solteiro(a)",
+     "v": "solteiro"
+    }
+   ]
+  },
+  {
+   "id": "oque",
+   "tipo": "escolha",
+   "pergunta": "O que você sente?",
+   "opcoes": [
+    {
+     "t": "Quase não penso em sexo",
+     "v": "sem"
+    },
+    {
+     "t": "Penso, mas na hora não engata",
+     "v": "responsivo"
+    },
+    {
+     "t": "Meu desejo é diferente de quem está comigo",
+     "v": "diferente"
+    },
+    {
+     "t": "Sumiu depois de uma fase (filho, trabalho, luto)",
+     "v": "fase"
+    }
+   ]
+  },
+  {
+   "id": "causa",
+   "tipo": "multi",
+   "pergunta": "O que pode estar pesando?",
+   "opcoes": [
+    {
+     "t": "Cansaço ou sono ruim",
+     "v": "sono"
+    },
+    {
+     "t": "Estresse",
+     "v": "estresse"
+    },
+    {
+     "t": "Problemas na relação",
+     "v": "relacao"
+    },
+    {
+     "t": "Autoestima, corpo",
+     "v": "corpo"
+    },
+    {
+     "t": "Remédio (antidepressivo, anticoncepcional...)",
+     "v": "remedio"
+    },
+    {
+     "t": "Não sei",
+     "v": "nao_sei"
+    }
+   ]
+  },
+  {
+   "id": "i1",
+   "tipo": "info",
+   "numero": "Desejo responsivo",
+   "titulo": "Nem todo desejo vem antes",
+   "texto": "Para muita gente, principalmente em relações longas, a vontade aparece depois que o carinho começa. Não é defeito: é outro jeito de o desejo funcionar.",
+   "fonte": "Basson, Journal of Sex & Marital Therapy, 2000"
+  },
+  {
+   "id": "sono",
+   "tipo": "escolha",
+   "pergunta": "Quantas horas você dorme por noite?",
+   "opcoes": [
+    {
+     "t": "Menos de 6",
+     "v": "pouco"
+    },
+    {
+     "t": "De 6 a 7",
+     "v": "medio"
+    },
+    {
+     "t": "Mais de 7",
+     "v": "bom"
+    }
+   ]
+  },
+  {
+   "id": "idade",
+   "tipo": "numero",
+   "pergunta": "Quantos anos você tem?",
+   "placeholder": "Ex.: 34"
+  },
+  {
+   "id": "nome",
+   "tipo": "texto",
+   "pergunta": "Como você quer ser chamado(a) no plano?",
+   "placeholder": "Ex.: Rafael",
+   "min": 2
+  },
+  {
+   "id": "carregando",
+   "tipo": "carregando",
+   "titulo": "Montando o seu plano",
+   "itens": [
+    "Separando os seus freios",
+    "Escolhendo os exercícios",
+    "Preparando o seu diário"
+   ],
+   "segundos": 6
+  },
+  {
+   "id": "contato",
+   "tipo": "dados",
+   "campos": [
+    "email",
+    "whatsapp"
+   ],
+   "pergunta": "{nome}, o seu plano está pronto",
+   "ajuda": "Para onde mando? O e-mail chega com assunto discreto e o arquivo tem nome neutro. Seus dados ficam só com a gente e você pode pedir para apagar a qualquer hora.",
+   "botao": "Ver meu resultado"
+  }
+ ],
+ "resultado": {
+  "selo": "Seu plano",
+  "inclui": [
+   "O que está freando o seu desejo",
+   "21 dias, um exercício por dia",
+   "Diário do desejo e lista sim, não, talvez",
+   "Versão a dois ou só sua",
+   "Encontro marcado: como montar",
+   "Dicas naturais: maca peruana, ginseng, zinco"
+  ],
+  "botao": "Quero o meu plano",
+  "garantia": "7 dias. Não gostou, devolvemos o valor.",
+  "garantia_curta": "Garantia de 7 dias",
+  "contador": false,
+  "faq": [
+   {
+    "p": "Alguém vai saber?",
+    "r": "Não. O e-mail chega com assunto discreto, o arquivo tem nome neutro e a cobrança aparece como Cakto."
+   },
+   {
+    "p": "Em quanto tempo melhora?",
+    "r": "Cada pessoa tem o seu ritmo. Muita gente sente diferença durante as 3 semanas, mas não prometemos resultado nem prazo."
+   }
+  ]
+ }
+}

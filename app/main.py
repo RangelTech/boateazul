@@ -24,7 +24,7 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.concurrency import run_in_threadpool
 
-from app import admin, auth, mailer, match, senha_rotas, whats
+from app import admin, auth, funil_volupia, mailer, match, senha_rotas, whats
 from produtos_core import acesso, armazenamento
 from app.config import Config, carregar
 from app.db import Banco, agora
@@ -628,6 +628,8 @@ def criar_app(cfg: Config | None = None, llm=None, gateway: whats.Gateway | None
     def painel():
         return FileResponse(ESTATICO / "painel.html")
 
+    funil_volupia.montar(app, cfg, enviar_email=lambda para, assunto, corpo: mailer.enviar(
+        cfg, para, assunto, "Seu material está pronto.", corpo))
     return app
 
 

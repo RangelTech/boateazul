@@ -1,0 +1,227 @@
+{
+ "titulo": "Menos tela, mais vida em 21 dias",
+ "titulo_pagina": "Plano de 21 dias para controlar a pornografia | VolupIA",
+ "descricao": "Gatilhos, ambiente e plano para a hora da vontade. Sem culpa e sem sermão.",
+ "rodape": "VolupIA · Conteúdo para maiores de 18 anos.",
+ "capa": {
+  "titulo": "Quer ver menos e não consegue? O problema não é falta de força de vontade.",
+  "texto": "Responda 10 perguntas e receba um plano de 21 dias com os seus gatilhos, regras e o que fazer na hora da vontade.",
+  "selos": [
+   "Prévia grátis",
+   "100% sigiloso",
+   "PDF na hora"
+  ],
+  "botao": "Montar o meu plano",
+  "nota": "Para maiores de 18 anos"
+ },
+ "passos": [
+  {
+   "id": "maior",
+   "tipo": "escolha",
+   "pergunta": "Antes de começar: este plano é só para maiores de 18 anos. Suas respostas são confidenciais e servem só para montar o seu plano.",
+   "opcoes": [
+    {
+     "t": "Tenho 18 anos ou mais e quero continuar",
+     "v": "sim"
+    }
+   ]
+  },
+  {
+   "id": "sexo",
+   "tipo": "escolha",
+   "pergunta": "Você é…",
+   "opcoes": [
+    {
+     "t": "Homem",
+     "v": "m"
+    },
+    {
+     "t": "Mulher",
+     "v": "f"
+    }
+   ]
+  },
+  {
+   "id": "relacao",
+   "tipo": "escolha",
+   "pergunta": "Hoje você está…",
+   "opcoes": [
+    {
+     "t": "Casado(a) ou morando junto",
+     "v": "casado"
+    },
+    {
+     "t": "Namorando",
+     "v": "namoro"
+    },
+    {
+     "t": "Ficando com alguém",
+     "v": "ficando"
+    },
+    {
+     "t": "Solteiro(a)",
+     "v": "solteiro"
+    }
+   ]
+  },
+  {
+   "id": "freq",
+   "tipo": "escolha",
+   "pergunta": "Com que frequência você vê hoje?",
+   "opcoes": [
+    {
+     "t": "Todo dia",
+     "v": "diario"
+    },
+    {
+     "t": "Várias vezes por semana",
+     "v": "semana"
+    },
+    {
+     "t": "Uma vez por semana",
+     "v": "uma"
+    },
+    {
+     "t": "Menos que isso",
+     "v": "menos"
+    }
+   ]
+  },
+  {
+   "id": "quando",
+   "tipo": "multi",
+   "pergunta": "Quando mais acontece?",
+   "opcoes": [
+    {
+     "t": "À noite, na cama",
+     "v": "noite"
+    },
+    {
+     "t": "Quando estou entediado",
+     "v": "tedio"
+    },
+    {
+     "t": "Estresse ou ansiedade",
+     "v": "estresse"
+    },
+    {
+     "t": "Sozinho em casa",
+     "v": "sozinho"
+    },
+    {
+     "t": "Depois de beber",
+     "v": "bebida"
+    }
+   ]
+  },
+  {
+   "id": "objetivo",
+   "tipo": "escolha",
+   "pergunta": "O que você quer?",
+   "opcoes": [
+    {
+     "t": "Parar de vez",
+     "v": "parar"
+    },
+    {
+     "t": "Reduzir e ter controle",
+     "v": "reduzir"
+    }
+   ]
+  },
+  {
+   "id": "afeta",
+   "tipo": "multi",
+   "pergunta": "Em que isso atrapalha?",
+   "opcoes": [
+    {
+     "t": "Na relação",
+     "v": "relacao"
+    },
+    {
+     "t": "Desejo ou ereção com outra pessoa",
+     "v": "desejo"
+    },
+    {
+     "t": "Tempo e foco",
+     "v": "foco"
+    },
+    {
+     "t": "Culpa",
+     "v": "culpa"
+    },
+    {
+     "t": "Não sei",
+     "v": "nao_sei"
+    }
+   ]
+  },
+  {
+   "id": "i1",
+   "tipo": "info",
+   "numero": "Ambiente",
+   "titulo": "Força de vontade cansa. Ambiente não.",
+   "texto": "Hábitos automáticos respondem mais à mudança de ambiente e a planos do tipo \"se acontecer isso, faço aquilo\" do que à força de vontade.",
+   "fonte": "Wood e Neal, Psychological Review, 2007; Gollwitzer, 1999"
+  },
+  {
+   "id": "idade",
+   "tipo": "numero",
+   "pergunta": "Quantos anos você tem?",
+   "placeholder": "Ex.: 34"
+  },
+  {
+   "id": "nome",
+   "tipo": "texto",
+   "pergunta": "Como você quer ser chamado(a) no plano?",
+   "placeholder": "Ex.: Rafael",
+   "min": 2
+  },
+  {
+   "id": "carregando",
+   "tipo": "carregando",
+   "titulo": "Montando o seu plano",
+   "itens": [
+    "Mapeando os seus gatilhos",
+    "Montando as regras",
+    "Preparando o seu registro"
+   ],
+   "segundos": 6
+  },
+  {
+   "id": "contato",
+   "tipo": "dados",
+   "campos": [
+    "email",
+    "whatsapp"
+   ],
+   "pergunta": "{nome}, o seu plano está pronto",
+   "ajuda": "Para onde mando? O e-mail chega com assunto discreto e o arquivo tem nome neutro. Seus dados ficam só com a gente e você pode pedir para apagar a qualquer hora.",
+   "botao": "Ver meu resultado"
+  }
+ ],
+ "resultado": {
+  "selo": "Seu plano",
+  "inclui": [
+   "Os seus gatilhos e as regras para cada um",
+   "21 dias, um passo por dia",
+   "Surfar a vontade: o exercício de 10 minutos",
+   "O que fazer se recair",
+   "Plano de manutenção até o dia 66"
+  ],
+  "botao": "Quero o meu plano",
+  "garantia": "7 dias. Não gostou, devolvemos o valor.",
+  "garantia_curta": "Garantia de 7 dias",
+  "contador": false,
+  "faq": [
+   {
+    "p": "Alguém vai saber?",
+    "r": "Não. O e-mail chega com assunto discreto, o arquivo tem nome neutro e a cobrança aparece como Cakto."
+   },
+   {
+    "p": "Em quanto tempo melhora?",
+    "r": "Cada pessoa tem o seu ritmo. Muita gente sente diferença durante as 3 semanas, mas não prometemos resultado nem prazo."
+   }
+  ]
+ }
+}
