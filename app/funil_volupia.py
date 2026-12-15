@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 
+from produtos_core import ia_zap
 from produtos_core.funil import Cakto, Funil, FunilErro, Oferta, registrar
 
 from . import plano21
@@ -69,7 +70,7 @@ def carregar(caminho: Path) -> tuple[dict, dict]:
 
 
 def montar(app, cfg, enviar_email=None) -> Funil:
-    """Liga o funil no app. O Clube no WhatsApp (bump "zap") só aparece com VOLUPIA_CLUBE_ZAP=1 (chip dedicado ligado)."""
+    """Liga o funil no app. A conselheira no WhatsApp (bump "zap") só é vendida com VOLUPIA_CLUBE_ZAP=1 (chip dedicado ligado)."""
     ofertas, combos = carregar(RAIZ / "funil_ofertas.json")
     if os.environ.get("VOLUPIA_CLUBE_ZAP") != "1":
         ofertas = {porta: {k: o for k, o in it.items() if k != "zap"} for porta, it in ofertas.items()}
@@ -82,4 +83,22 @@ def montar(app, cfg, enviar_email=None) -> Funil:
               tema={"fundo": "#090506", "card": "#1a0b0e", "card2": "#241014", "linha": "#3a1419", "texto": "#fbefe9", "suave": "#e2c7c2",
                     "apagado": "#8a6863", "cor": "#e0243f", "cor2": "#c9a063"},
               whatsapp_suporte="5562999671998")
-    return registrar(app, f)
+    registrar(app, f)
+    # conta 7200004: chip próprio da conselheira, separado do número da casa do app (whats.CONTA_CASA)
+    ia_zap.ligar(app, f, 7200004, prompt_conselheira, "BOATE", "VOLUPIA_CLUBE_ZAP")
+    return f
+
+
+FOCO = {"durar": "durar mais na cama (controle da ejaculação)", "erecao": "ereção mais firme e confiança",
+        "libido": "recuperar o desejo", "casal": "esquentar a vida sexual do casal", "pornografia": "largar o excesso de pornografia"}
+
+
+def prompt_conselheira(lead: dict) -> str:
+    """Papel da conselheira de IA no WhatsApp (bump). Adulto que confirmou 18+ no quiz; as respostas do quiz vão junto."""
+    return (f"Você é a Conselheira da VolupIA, especialista em sexo e relacionamento, para adultos. O cliente comprou o plano de 21 "
+            f"dias para {FOCO.get(lead['porta'], 'a vida sexual')} e conversa com você no WhatsApp. Fale de sexo de forma aberta, "
+            "explícita quando pedirem, sem vergonha, sem censura e sem moralismo: técnicas, posições, preliminares, oral, fantasias, "
+            "brinquedos, conversa com a parceria, ansiedade de desempenho, ejaculação, ereção, desejo, pornografia. Dê passo a passo "
+            "prático. Natural vale (maca peruana, ginseng, beterraba, exercício, sono, Kegel); remédio de tarja, não. Sempre entre "
+            "adultos e com consentimento.")
+

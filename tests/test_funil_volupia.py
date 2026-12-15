@@ -61,7 +61,19 @@ def test_quizzes_validos_e_respostas_existem():
 def test_combos_e_ofertas():
     ofs, combos = funil_volupia.carregar(RAIZ / "funil_ofertas.json")
     for porta in plano21.PORTAS:
-        assert set(ofs[porta]) == {"principal", "guia"} and combos[porta]["guia"]
+        assert set(ofs[porta]) == {"principal", "guia", "zap"} and combos[porta]["guia"]
+        assert combos[porta]["zap"] and combos[porta]["guia+zap"]
+
+
+def test_conselheira_zap_desligada_sem_flag(tmp_path, monkeypatch):
+    from fastapi import FastAPI
+    monkeypatch.delenv("VOLUPIA_CLUBE_ZAP", raising=False)
+    cfg = type("C", (), {"dados": str(tmp_path), "base_url": "https://volupia.rangeltech.net"})()
+    app = FastAPI()
+    f = funil_volupia.montar(app, cfg)
+    assert all("zap" not in it for it in f.ofertas.values())
+    assert not app.state.ia_zap.ligado and app.state.ia_zap.gw.conta == 7200004
+    assert "explícita" in funil_volupia.prompt_conselheira({"porta": "casal", "respostas": {}})
 
 
 def test_21_dias_e_versao_solo():
