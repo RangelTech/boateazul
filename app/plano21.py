@@ -11,6 +11,8 @@ import html
 import re
 from pathlib import Path
 
+from .conteudo21 import C as CONTEUDO, ENCONTROS30
+
 RAIZ = Path(__file__).resolve().parent.parent
 FONTES = Path(__file__).resolve().parent / "fontes"
 PORTAS = ("durar", "erecao", "libido", "casal", "pornografia")
@@ -398,7 +400,7 @@ td{border-bottom:1px solid #f0e2df;padding:2mm 2.5mm;vertical-align:top}tr:nth-c
 td.n{width:12mm;font-weight:800;color:#b0182f}td.c{width:9mm;text-align:center;color:#c9a9a4}td.t{width:42mm;font-weight:600}
 .sem{background:#f7ebe8 !important;font-weight:700;color:#5a0d18}
 .item{page-break-inside:avoid;margin:0 0 2.5mm;padding-left:9mm;text-indent:-9mm}.item b.nn{display:inline-block;width:9mm;text-indent:0;color:#b0182f}
-.nota{font-size:8pt;color:#8a6863;margin-top:6mm}.ass{margin-top:14mm;border-top:1px solid #1c1012;width:90mm;padding-top:1.5mm;font-size:9pt;color:#5d4a47}
+.nota{font-size:8pt;color:#8a6863;margin-top:6mm}.chk td{padding:1.3mm 2.5mm}.lst{margin:0 0 2mm;padding-left:5mm}.lst li{margin:0 0 1mm}.ex p.tx{margin:0;font-size:9.4pt}td.c{width:12mm}.enc{page-break-inside:avoid;border:1px solid #f0e2df;border-radius:4mm;padding:3mm 4mm;margin:0 0 2.5mm}.enc h4{margin:0 0 1mm;font-size:11pt}.enc h4 b{color:#b0182f;margin-right:2mm}.enc p{margin:.6mm 0;font-size:9.3pt}.enc .fr{color:#b0182f;font-style:italic}.ass{margin-top:14mm;border-top:1px solid #1c1012;width:90mm;padding-top:1.5mm;font-size:9pt;color:#5d4a47}
 """
 
 
@@ -408,15 +410,40 @@ def _pagina(corpo: str) -> str:
 
 
 def _capa(titulo: str, destaque: str, p: dict, sub: str) -> str:
-    return (f'<section class="capa"><span class="tag">VolupIA · plano pessoal · +18</span><h1>{e(titulo)}<br><span>{e(destaque)}</span></h1>'
+    return (f'<section class="capa"><span class="tag">VolupIA · plano pessoal</span><h1>{e(titulo)}<br><span>{e(destaque)}</span></h1>'
             f'<p class="sub">{e(sub)}</p><div class="nome">{e(p["nome"])}</div>'
-            f'<div class="rod">Preparado em {dt.date.today():%d/%m/%Y} · volupia.rangeltech.net · Conteúdo para maiores de 18 anos.</div></section>')
+            f'<div class="rod">Preparado em {dt.date.today():%d/%m/%Y} · volupia.rangeltech.net</div></section>')
 
 
 def _ex(eid: str) -> str:
     nome, quando, passos = EXER[eid]
     return (f'<div class="ex"><h4>{e(nome)}</h4><div class="m">{e(quando)}</div>'
             f'<ol>{"".join(f"<li>{e(x)}</li>" for x in passos)}</ol></div>')
+
+
+def html_conteudo(p: dict) -> str:
+    c = CONTEUDO[p["porta"]]
+    h = '<section class="sec"><p class="k">Entenda</p><h2>Como funciona</h2>'
+    h += "".join(f"<h3>{e(t)}</h3><p>{e(x)}</p>" for t, x in c["como"])
+    h += '<h3>Sinais de que está funcionando</h3><ul class="lst">' + "".join(f"<li>{e(x)}</li>" for x in c["sinais"]) + "</ul>"
+    h += ('<h3>Erros que travam o resultado</h3><table><tr><th>Erro</th><th>Por que atrapalha</th><th>Faça assim</th></tr>'
+          + "".join(f'<tr><td class="t">{e(a)}</td><td>{e(b)}</td><td>{e(d)}</td></tr>' for a, b, d in c["erros"]) + "</table></section>")
+    h += ('<section class="sec"><p class="k">Na prática</p><h2>Técnicas que fazem diferença</h2>'
+          + "".join(f'<div class="ex"><h4>{e(t)}</h4><p class="tx">{e(x)}</p></div>' for t, x in c["tecnicas"]))
+    if c.get("posicoes") and (p["dupla"] or p["porta"] == "casal"):
+        h += ('<h3>Posições</h3><table><tr><th>Posição</th><th>Como</th><th>Por que ajuda</th></tr>'
+              + "".join(f'<tr><td class="t">{e(a)}</td><td>{e(b)}</td><td>{e(d)}</td></tr>' for a, b, d in c["posicoes"]) + "</table>")
+    h += '</section>'
+    if c.get("simnao"):
+        h += ('<section class="sec"><p class="k">Para preencher</p><h2>Lista sim, não, talvez</h2><p>Cada um marca a sua, sem mostrar. '
+              'Depois juntem só os sim e talvez em comum.</p><table class="chk"><tr><th>Ideia</th><th>Sim</th><th>Não</th><th>Talvez</th></tr>'
+              + "".join(f'<tr><td>{e(x)}</td><td class="c">○</td><td class="c">○</td><td class="c">○</td></tr>' for x in c["simnao"])
+              + "</table></section>")
+    h += ('<section class="sec"><p class="k">Pronto para usar</p><h2>O que falar</h2>'
+          + "".join(f'<div class="ex"><h4>{e(t)}</h4><p class="tx">{e(x)}</p></div>' for t, x in c["roteiro"])
+          + '<h3>Se der errado</h3><table><tr><th>Aconteceu</th><th>Faça isso</th></tr>'
+          + "".join(f'<tr><td class="t">{e(a)}</td><td>{e(b)}</td></tr>' for a, b in c["errado"]) + "</table></section>")
+    return h
 
 
 SEMANAS = {"durar": ("Conhecer o corpo", "Controle", "Levar para a vida real"), "erecao": ("Corpo primeiro", "Tirar a pressão", "Voltar com calma"),
@@ -454,57 +481,26 @@ def html_plano(p: dict) -> str:
                    '<h3>Como usar</h3><p>Faça um dia de cada vez, na ordem. Perdeu um dia? Continue de onde parou, sem recomeçar. '
                    'Marque o círculo de cada dia feito e preencha o registro no fim de cada semana.</p>' + html_natural(p) + '</section>'
                    '<section class="sec"><p class="k">Ferramentas</p><h2>Os exercícios do plano</h2>'
-                   + "".join(_ex(x) for x in exs) + parceria_quadro(p) + '</section>'
-                   f'<section class="sec"><p class="k">Dia a dia</p><h2>Os seus 21 dias</h2><table>{linhas}</table></section>'
+                   + "".join(_ex(x) for x in exs) + parceria_quadro(p) + '</section>' + html_conteudo(p)
+                   + f'<section class="sec"><p class="k">Dia a dia</p><h2>Os seus 21 dias</h2><table>{linhas}</table></section>'
                    f'<section class="sec"><p class="k">Registro</p><h2>Como você está indo</h2>{registro}'
                    f'<h3>Depois do dia 21</h3><p>{e(manut)}</p>{nota_final(p)}'
                    f'<div class="ass">{e(p["nome"])} · início em ___/___/______</div></section>')
 
 
-ENCONTROS = {
-    "Conversa": ["Três perguntas que vocês nunca fizeram um ao outro: escrevam e sorteiem.",
-                 "Linha do tempo: desenhem juntos os 5 momentos mais marcantes da relação.",
-                 "Noite do \"eu nunca\": revelações leves, cada um escolhe o que conta.",
-                 "Mapa do corpo: cada um mostra, com a mão do outro, onde gosta de carinho.",
-                 "Carta de 10 linhas: o que me atraiu em você no começo e o que me atrai hoje.",
-                 "Sim, não, talvez: atualizem a lista e escolham um item novo.",
-                 "Jantar sem celular com uma regra: só falar do futuro de vocês dois.",
-                 "Playlist a dois: cada um põe 5 músicas e conta por que escolheu.",
-                 "Pergunta do mês: \"o que eu poderia fazer para você se sentir mais desejado(a)?\"",
-                 "Recriar o primeiro encontro: mesmo prato, mesma música ou mesmo lugar."],
-    "Toque": ["Massagem de 20 minutos cada um, com óleo, só costas e pés.",
-              "Foco nas sensações, fase 1, de olhos vendados para quem recebe.",
-              "Banho a dois com luz baixa, sem pressa.",
-              "Toque com objetos: pena, gelo, tecido macio. Quem recebe dá nota.",
-              "Dança lenta na sala, de rosto colado, 3 músicas.",
-              "Beijo de 2 minutos sem passar disso: o desejo cresce quando espera.",
-              "Massagem de mãos e rosto, 10 minutos cada, falando só o necessário.",
-              "Conchinha de 15 minutos respirando no mesmo ritmo.",
-              "Quem recebe só diz \"mais\", \"menos\" ou \"aí\": guiar sem vergonha.",
-              "Noite sem roupa e sem sexo: só toque e conversa na cama."],
-    "Aventura": ["Encontro surpresa: um planeja tudo, o outro só sabe a hora.",
-                 "Mudar de cômodo ou de horário: a manhã de sábado pode render mais que a noite.",
-                 "Hotel ou motel por algumas horas, sem filhos e sem pressa.",
-                 "Bilhete escondido de manhã com um convite para a noite.",
-                 "Roupa escolhida pelo outro para um jantar.",
-                 "Jogo de dados ou cartas com ações combinadas antes (cada um veta o que quiser).",
-                 "Piquenique, trilha ou passeio novo: adrenalina leve aproxima.",
-                 "Fotos só de vocês dois, num lugar bonito da cidade.",
-                 "Noite temática: comida, música e roupa de um país.",
-                 "Ritual de fim de semana: 1 hora só de vocês, marcada na agenda como compromisso."]}
-
-
 def html_guia(p: dict) -> str:
-    n, blocos = 0, ""
-    for grupo, itens in ENCONTROS.items():
-        blocos += f'<h3>{e(grupo)}</h3>'
-        for it in itens:
-            n += 1
-            blocos += f'<p class="item"><b class="nn">{n}</b>{e(it)}</p>'
-    return _pagina(_capa("Guia do casal", "30 encontros", p, "Ideias para conversar, tocar e sair da rotina, uma por noite ou uma por semana.")
+    blocos, grupo = "", ""
+    for n, (g, tit, prep, como, frase) in enumerate(ENCONTROS30, 1):
+        if g != grupo:
+            grupo = g
+            blocos += f'<h3>{e(g)}</h3>'
+        blocos += (f'<div class="enc"><h4><b>{n}</b>{e(tit)}</h4><p><b>Prepare:</b> {e(prep)}</p><p><b>Como:</b> {e(como)}</p>'
+                   f'<p class="fr">Para começar: {e(frase)}</p></div>')
+    return _pagina(_capa("Guia do casal", "30 encontros", p, "Conversa, toque e aventura: o que preparar, como fazer e a frase para começar.")
                    + '<section><p class="k">Antes de começar</p><h2>Como usar o guia</h2>'
-                   '<p>Escolham juntos. Qualquer um pode vetar qualquer ideia, sem explicar. Consentimento é contínuo: dá para parar no meio. '
-                   'Comecem pela parte de conversa se faz tempo que vocês não têm um momento a dois.</p>'
+                   '<p>Um encontro por semana já muda o clima da casa; dois por semana, muda a relação. Escolham juntos e vale vetar qualquer '
+                   'ideia sem explicar. Comecem pela conversa se faz tempo que vocês não têm um momento a dois; vão para o toque quando a '
+                   'conversa estiver fluindo; deixem a aventura para quando der vontade de surpreender.</p>'
                    + blocos + f'<div class="ass">{e(p["nome"])} · nosso primeiro encontro do guia: ___/___</div></section>')
 
 
